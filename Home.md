@@ -11,7 +11,7 @@ Version 1:<br>
 *Needs testing on Linux
 *Needs Windows service implementation 
 
-Version 2:
-Add data channel support to enable:
+Version 2:<br>
+Add data channel support to enable:<br>
 *screen sharing
 *IM
